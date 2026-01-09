@@ -85,6 +85,16 @@ namespace IU
             return FromArgb(a, r, g, b);
         }
 
+        public static Color FromUInt32(uint argb)
+        {
+            byte a = (byte)((argb >> 24) & 0xFF);
+            byte r = (byte)((argb >> 16) & 0xFF);
+            byte g = (byte)((argb >> 8) & 0xFF);
+            byte b = (byte)(argb & 0xFF);
+
+            return FromArgb(a, r, g, b);
+        }
+
         public static Color FromHsv(double hue, double saturation, double brightness)
         {
             var result = new Color();
