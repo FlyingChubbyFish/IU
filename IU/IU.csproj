@@ -4,8 +4,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <AssemblyVersion>1.0.9508.19377</AssemblyVersion>
-    <FileVersion>1.0.9508.19377</FileVersion>
+    <AssemblyVersion>1.0.9508.23378</AssemblyVersion>
+    <FileVersion>1.0.9508.23378</FileVersion>
   </PropertyGroup>
 
 </Project>
