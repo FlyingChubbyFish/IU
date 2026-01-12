@@ -12,7 +12,7 @@ namespace IU
 
         private bool TryGetPresetValue(RelativeProperty property, out object? value)
         {
-            var preset = GetValue(PresetProperty);
+            var preset = _preset;
 
             if (preset != null && preset.TryGetValue(property, out value))
                 return true;
@@ -29,10 +29,16 @@ namespace IU
 
         public RelativeObject? Parent { get; set; }
 
+        private Preset? _preset; // 非 RelativeProperty
+
         public Preset? Preset
         {
-            get => GetValue(PresetProperty);
-            set => SetValue(PresetProperty, value);
+            get => _preset;
+            set
+            {
+                InvalidatePresetValues(_preset, value);
+                _preset = value;
+            }
         }
 
         protected void SetValue<T>(RelativeProperty<T> property, T value)

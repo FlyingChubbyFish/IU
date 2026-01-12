@@ -48,5 +48,7 @@ namespace IU
         public double Vertical => Top + Bottom;
 
         public static Thickness Zero { get; }
+
+        public bool IsUniform => Left == Top && Top == Right && Right == Bottom;
     }
 }
